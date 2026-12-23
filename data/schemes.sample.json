@@ -1,0 +1,18 @@
+[
+  {
+    "id": "nsp-post-matric-sc",
+    "name": "Post Matric Scholarship for SC Students (Central)",
+    "provider": "Ministry of Social Justice and Empowerment via NSP",
+    "level": "central",
+    "state": null,
+    "education_levels": ["class_11_12","diploma","undergraduate","postgraduate"],
+    "eligibility": {"category": ["SC"], "max_family_income_inr": 250000},
+    "benefits": "Maintenance allowance and course fee support as per scheme norms",
+    "documents": ["Aadhaar","caste certificate","income certificate","previous marksheet","bank passbook","bonafide certificate"],
+    "deadline": null,
+    "official_apply_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Sample entry: verify current-year guidelines and deadline on NSP before recommending."
+  }
+]

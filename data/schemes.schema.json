@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["id","name","provider","level","state","education_levels","eligibility","benefits","documents","official_apply_url","source_url","last_verified"],
+  "properties": {
+    "id": {"type":"string"},
+    "name": {"type":"string"},
+    "provider": {"type":"string"},
+    "level": {"enum":["central","state"]},
+    "state": {"type":["string","null"]},
+    "education_levels": {"type":"array","items":{"type":"string"}},
+    "eligibility": {"type":"object"},
+    "benefits": {"type":"string"},
+    "documents": {"type":"array","items":{"type":"string"}},
+    "deadline": {"type":["string","null"]},
+    "official_apply_url": {"type":"string"},
+    "source_url": {"type":"string"},
+    "last_verified": {"type":"string"}
+  }
+}
