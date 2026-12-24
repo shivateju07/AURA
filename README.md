@@ -19,9 +19,34 @@ python3 -m backend.pipeline
 Runs the full pipeline on a sample profile (AP, undergraduate, OBC, income Rs 1.8L, female)
 and prints a ranked markdown report with citations and a document checklist.
 
+## Run the API (Day 2)
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/uvicorn backend.api:app --reload --port 8000
+```
+Interactive docs: http://localhost:8000/docs
+
+| Endpoint | What it does |
+|---|---|
+| `GET /health` | Service + dataset status |
+| `GET /schemes?state=TN&level=central&category=SC` | List schemes with filters |
+| `GET /schemes/{id}` | One scheme by id |
+| `POST /research` | Profile JSON -> plan, ranked eligible/possibly/not-eligible with reasons + citations, document checklist, critic flags, markdown report |
+| `GET /tools` | MCP-style tool registry |
+
+```bash
+curl -X POST localhost:8000/research -H 'Content-Type: application/json' -d '{
+  "state": "AP", "education_level": "undergraduate", "category": "OBC",
+  "family_income_inr": 180000, "gender": "female",
+  "minority": false, "disability": false}'
+```
+CORS is enabled for local frontend dev (`http://localhost:3000`); add deployed
+origins via `AURA_CORS_ORIGINS` (see `.env.example`). No API key required.
+
 ## Run tests
 ```bash
-python3 -m unittest discover -s backend/tests -t . -v
+python3 -m unittest discover -s backend/tests -t . -v          # stdlib core
+.venv/bin/python -m unittest discover -s backend/tests -t . -v  # + API tests
 ```
 
 ## Layout
@@ -30,13 +55,16 @@ python3 -m unittest discover -s backend/tests -t . -v
 - `backend/agents/` — planner, researcher, critic (official-source + deadline verification), writer
 - `backend/mcp_tools/` — scheme_search, eligibility_check, document_checklist, deadline_tracker, official_source_fetch (gov domains only), with MCP-style tool registry
 - `backend/pipeline.py` — `run_aura(profile)` orchestration + CLI demo
+- `backend/api.py` — FastAPI app (health, schemes, research, tools) with Pydantic validation + CORS
 - `backend/tests/` — stdlib unittest suite
 
-## Honest status (Day 1 of 5)
-Backend foundation working and tested. Deadlines are intentionally `null` until verified
+## Honest status (Day 2 of 5)
+FastAPI backend + API working and tested (18 tests: 12 core + 6 API). Tamil Nadu
+scheme URLs now point to the specific official portals (Adi Dravidar scholarship
+portal for SC/ST, TN scholarships portal for BC/MBC, Penkalvi for Pudhumai Penn). Deadlines are intentionally `null` until verified
 against the current cycle on official portals; benefit amounts are described generally,
 not invented. Schemes with criteria a profile cannot confirm (merit, special categories)
-are reported as "possibly eligible", never "eligible". Next: FastAPI layer, frontend,
+are reported as "possibly eligible", never "eligible". Next: report/checklist polish, frontend,
 free deployment. See `docs/ARCHITECTURE.md` and `docs/ROADMAP.md`.
 
 ## Stack (free)

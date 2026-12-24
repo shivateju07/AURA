@@ -22,7 +22,7 @@ class TestDataset(unittest.TestCase):
     def test_official_sources_and_verified(self):
         for s in SCHEMES:
             self.assertTrue(critic.is_official(s["source_url"]), s["id"])
-            self.assertEqual(s["last_verified"], "2026-12-23")
+            self.assertGreaterEqual(s["last_verified"], "2026-12-23")
 
 class TestEligibility(unittest.TestCase):
     def test_eligible(self):
