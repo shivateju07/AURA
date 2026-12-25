@@ -19,7 +19,7 @@ python3 -m backend.pipeline
 Runs the full pipeline on a sample profile (AP, undergraduate, OBC, income Rs 1.8L, female)
 and prints a ranked markdown report with citations and a document checklist.
 
-## Run the API (Day 2)
+## Run the API (Day 2, polished Day 3)
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/uvicorn backend.api:app --reload --port 8000
@@ -31,7 +31,7 @@ Interactive docs: http://localhost:8000/docs
 | `GET /health` | Service + dataset status |
 | `GET /schemes?state=TN&level=central&category=SC` | List schemes with filters |
 | `GET /schemes/{id}` | One scheme by id |
-| `POST /research` | Profile JSON -> plan, ranked eligible/possibly/not-eligible with reasons + citations, document checklist, critic flags, markdown report |
+| `POST /research` | Profile JSON -> plan, ranked eligible/possibly/not-eligible with reasons + citations, document checklist, grouped verification, exceptional critic flags, markdown report |
 | `GET /tools` | MCP-style tool registry |
 
 ```bash
@@ -57,15 +57,24 @@ python3 -m unittest discover -s backend/tests -t . -v          # stdlib core
 - `backend/pipeline.py` — `run_aura(profile)` orchestration + CLI demo
 - `backend/api.py` — FastAPI app (health, schemes, research, tools) with Pydantic validation + CORS
 - `backend/tests/` — stdlib unittest suite
+- `docs/sample-report.md` — Day 3 sample report from a demo profile
 
-## Honest status (Day 2 of 5)
-FastAPI backend + API working and tested (18 tests: 12 core + 6 API). Tamil Nadu
-scheme URLs now point to the specific official portals (Adi Dravidar scholarship
-portal for SC/ST, TN scholarships portal for BC/MBC, Penkalvi for Pudhumai Penn). Deadlines are intentionally `null` until verified
-against the current cycle on official portals; benefit amounts are described generally,
-not invented. Schemes with criteria a profile cannot confirm (merit, special categories)
-are reported as "possibly eligible", never "eligible". Next: report/checklist polish, frontend,
-free deployment. See `docs/ARCHITECTURE.md` and `docs/ROADMAP.md`.
+## Honest status (Day 3 of 5)
+Critic/writer report polish done and tested (24 tests: 18 core + 6 API).
+Reports now open with a summary block (eligible / possibly / not-eligible counts
++ combined documents count), repeated verification notes are grouped into one
+section (deadlines are not recorded for the 27 curated schemes - verify the
+current cycle on the official portal; no deadline is ever invented), per-scheme
+critic notes appear only for exceptional flags, and each eligible scheme has a
+"Next step" line with its official apply link (guide-and-prepare only - AURA
+never submits for the user). See `docs/sample-report.md` for a demo-profile
+report. `POST /research` also returns a grouped `verification` object alongside
+the existing fields. Tamil Nadu scheme URLs point to the specific official
+portals. Benefit amounts are described generally, not invented. Schemes with
+criteria a profile cannot confirm (merit, special categories) are reported as
+"possibly eligible", never "eligible". No auth/rate-limiting yet - needed
+before public deploy. Next: frontend, free deployment. See
+`docs/ARCHITECTURE.md` and `docs/ROADMAP.md`.
 
 ## Stack (free)
 Next.js + TypeScript + Tailwind (Vercel) · Python agents · MCP tools · Supabase PostgreSQL · BYO LLM key with rules-engine fallback.

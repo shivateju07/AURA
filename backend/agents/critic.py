@@ -24,9 +24,34 @@ def critique(evaluated: list, today=None) -> list:
                     flags.append(f"deadline {deadline} has passed - check for next cycle")
             except ValueError:
                 flags.append(f"unparseable deadline: {deadline}")
-        else:
-            flags.append("deadline not recorded - verify current cycle on official portal")
+        # Missing deadline is NOT a per-scheme flag: it is grouped once in
+        # grouped_verification() so reports don't repeat the same note 27x.
+        # A deadline is never invented - unknown stays unknown.
         if item["result"]["status"] == "eligible" and item["result"]["unknowns"]:
             flags.append("marked eligible despite unknown criteria - investigate")
         out.append({**item, "critic_flags": flags})
     return out
+
+
+DEADLINE_NOTE = ("Deadlines: verify current cycle on the official portal "
+                 "(not recorded for these schemes)")
+
+def grouped_verification(critiqued: list) -> dict:
+    """Group repeated verification info once, instead of per scheme.
+
+    Per-scheme critic_flags keep only exceptional flags (non-official
+    source, passed/unparseable deadline, missing last_verified,
+    eligible-despite-unknowns).
+    """
+    missing = [i["scheme"] for i in critiqued if not i["scheme"].get("deadline")]
+    exceptional = [{"scheme_id": i["scheme"]["id"],
+                    "scheme_name": i["scheme"]["name"], "flag": flag}
+                   for i in critiqued for flag in i.get("critic_flags", [])]
+    return {
+        "deadline_not_recorded": {
+            "count": len(missing),
+            "scheme_ids": [s["id"] for s in missing],
+            "note": DEADLINE_NOTE,
+        },
+        "exceptional_flags": exceptional,
+    }

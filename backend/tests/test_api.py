@@ -46,6 +46,12 @@ class TestApi(unittest.TestCase):
         for item in body["eligible"]:
             self.assertTrue(item["scheme"]["source_url"])
             self.assertIn("critic_flags", item)
+            self.assertFalse(any("deadline not recorded" in f
+                                 for f in item["critic_flags"]))
+        # Day 3: grouped verification, existing fields unchanged
+        self.assertEqual(body["verification"]["deadline_not_recorded"]["count"], 27)
+        self.assertEqual(body["report_markdown"].count("Deadlines: verify"), 1)
+        self.assertIn("## Summary", body["report_markdown"])
 
     def test_research_validation(self):
         self.assertEqual(client.post("/research", json={"state": "XX"}).status_code, 422)

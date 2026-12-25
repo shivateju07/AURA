@@ -1,4 +1,4 @@
-"""AURA FastAPI backend (Day 2).
+"""AURA FastAPI backend (Day 3).
 
 Endpoints:
   GET  /health          service + dataset status
@@ -27,7 +27,7 @@ app = FastAPI(
     title="AURA — AI Unified Research Assistant",
     description="Multi-agent scholarship research with verified official sources. "
                 "AURA guides and prepares only; users apply on official portals.",
-    version="0.2.0",
+    version="0.3.0",
 )
 
 # Local frontend dev (Next.js on :3000) + configurable extra origins.
@@ -75,6 +75,7 @@ class ResearchResponse(BaseModel):
     possibly_eligible: list
     not_eligible: list
     document_checklist: list
+    verification: dict = {}
     report_markdown: str
 
 
@@ -141,6 +142,7 @@ def research(profile: ProfileRequest):
         "counts": {k: len(v) for k, v in grouped.items()},
         **grouped,
         "document_checklist": checklist,
+        "verification": result.get("verification", {}),
         "report_markdown": result["report_markdown"],
     }
 
