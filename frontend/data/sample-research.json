@@ -1,0 +1,1247 @@
+{
+ "sample_profile": {
+  "state": "AP",
+  "education_level": "undergraduate",
+  "category": "OBC",
+  "family_income_inr": 180000,
+  "gender": "female",
+  "minority": false,
+  "disability": false
+ },
+ "plan": {
+  "profile": {
+   "state": "AP",
+   "education_level": "undergraduate",
+   "category": "OBC",
+   "family_income_inr": 180000,
+   "gender": "female",
+   "minority": false,
+   "disability": false
+  },
+  "missing_questions": [],
+  "steps": [
+   "Search curated dataset for central (NSP) schemes",
+   "Search curated dataset for AP schemes",
+   "Run deterministic eligibility rules on every scheme",
+   "Critic: verify official source, last-verified date and deadlines",
+   "Writer: ranked report with citations and document checklist"
+  ]
+ },
+ "counts": {
+  "eligible": 3,
+  "possibly_eligible": 6,
+  "not_eligible": 18
+ },
+ "eligible": [
+  {
+   "scheme": {
+    "id": "aicte-pragati",
+    "name": "AICTE Pragati Scholarship for Girl Students",
+    "provider": "AICTE (NSP)",
+    "level": "central",
+    "state": null,
+    "education_levels": [
+     "diploma",
+     "undergraduate"
+    ],
+    "eligibility": {
+     "gender": "female",
+     "max_family_income_inr": 800000
+    },
+    "benefits": "Annual support for girl students in technical education as per AICTE norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Family income within cap Rs 800,000",
+    "Gender criterion matches"
+   ],
+   "unknowns": [],
+   "failures": [],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "ap-post-matric",
+    "name": "AP Post Matric Scholarships (RTF/MTF)",
+    "provider": "Government of Andhra Pradesh (Jnanabhumi)",
+    "level": "state",
+    "state": "AP",
+    "education_levels": [
+     "class_11_12",
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "categories": [
+      "SC",
+      "ST",
+      "OBC",
+      "EBC",
+      "GENERAL"
+     ]
+    },
+    "benefits": "Reimbursement of tuition fee and maintenance charges for eligible categories as per AP norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "caste/community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://jnanabhumi.ap.gov.in/",
+    "source_url": "https://jnanabhumi.ap.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "eligible",
+   "reasons": [
+    "State matches (AP)",
+    "Education level covered (undergraduate)",
+    "Category matches (OBC)"
+   ],
+   "unknowns": [],
+   "failures": [],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "nsp-post-matric-obc-ebc-dnt",
+    "name": "Post Matric Scholarship for OBC, EBC and DNT Students (PM YASASVI)",
+    "provider": "Ministry of Social Justice and Empowerment (NSP)",
+    "level": "central",
+    "state": null,
+    "education_levels": [
+     "class_11_12",
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "categories": [
+      "OBC",
+      "EBC",
+      "DNT"
+     ],
+     "max_family_income_inr": 250000
+    },
+    "benefits": "Maintenance allowance and fee support as per scheme norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "caste/community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Category matches (OBC)",
+    "Family income within cap Rs 250,000"
+   ],
+   "unknowns": [],
+   "failures": [],
+   "critic_flags": []
+  }
+ ],
+ "possibly_eligible": [
+  {
+   "scheme": {
+    "id": "aicte-swanath",
+    "name": "AICTE Swanath Scholarship",
+    "provider": "AICTE (NSP)",
+    "level": "central",
+    "state": null,
+    "education_levels": [
+     "diploma",
+     "undergraduate"
+    ],
+    "eligibility": {
+     "max_family_income_inr": 800000,
+     "special_criteria": "Only for orphans / wards of martyred personnel and similar categories - confirm category"
+    },
+    "benefits": "Support for orphans / wards of martyred armed forces personnel and similar categories as per AICTE norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "supporting category certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "possibly_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Family income within cap Rs 800,000"
+   ],
+   "unknowns": [
+    "Only for orphans / wards of martyred personnel and similar categories - confirm category"
+   ],
+   "failures": [],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "nsp-central-sector",
+    "name": "Central Sector Scheme of Scholarship for College and University Students",
+    "provider": "Ministry of Education (NSP)",
+    "level": "central",
+    "state": null,
+    "education_levels": [
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "special_criteria": "Merit (board percentile) and income criteria apply - confirm on NSP"
+    },
+    "benefits": "Annual scholarship amount for meritorious students as per norms; income and marks criteria apply - verify on NSP",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "possibly_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)"
+   ],
+   "unknowns": [
+    "Merit (board percentile) and income criteria apply - confirm on NSP"
+   ],
+   "failures": [],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "inspire-she",
+    "name": "INSPIRE Scholarship for Higher Education (SHE)",
+    "provider": "Department of Science and Technology",
+    "level": "central",
+    "state": null,
+    "education_levels": [
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "special_criteria": "Merit criteria in science subjects apply - confirm on INSPIRE portal"
+    },
+    "benefits": "Annual scholarship for meritorious students pursuing natural/basic sciences; merit criteria apply",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://www.online-inspire.gov.in/",
+    "source_url": "https://www.online-inspire.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "possibly_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)"
+   ],
+   "unknowns": [
+    "Merit criteria in science subjects apply - confirm on INSPIRE portal"
+   ],
+   "failures": [],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "ap-jagananna-vasathi-deevena",
+    "name": "Jagananna Vasathi Deevena",
+    "provider": "Government of Andhra Pradesh (Jnanabhumi)",
+    "level": "state",
+    "state": "AP",
+    "education_levels": [
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "special_criteria": "Category and income criteria apply - confirm on Jnanabhumi"
+    },
+    "benefits": "Hostel and mess expense support for eligible students as per AP norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "caste/community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://jnanabhumi.ap.gov.in/",
+    "source_url": "https://jnanabhumi.ap.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "possibly_eligible",
+   "reasons": [
+    "State matches (AP)",
+    "Education level covered (undergraduate)"
+   ],
+   "unknowns": [
+    "Category and income criteria apply - confirm on Jnanabhumi"
+   ],
+   "failures": [],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "ap-jagananna-vidya-deevena",
+    "name": "Jagananna Vidya Deevena (Fee Reimbursement)",
+    "provider": "Government of Andhra Pradesh (Jnanabhumi)",
+    "level": "state",
+    "state": "AP",
+    "education_levels": [
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "special_criteria": "Category and income criteria apply - confirm on Jnanabhumi"
+    },
+    "benefits": "Tuition fee reimbursement for eligible students in higher education as per AP norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "caste/community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://jnanabhumi.ap.gov.in/",
+    "source_url": "https://jnanabhumi.ap.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "possibly_eligible",
+   "reasons": [
+    "State matches (AP)",
+    "Education level covered (undergraduate)"
+   ],
+   "unknowns": [
+    "Category and income criteria apply - confirm on Jnanabhumi"
+   ],
+   "failures": [],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "pmss-capf",
+    "name": "Prime Minister's Scholarship Scheme for CAPF and Assam Rifles",
+    "provider": "Ministry of Home Affairs (NSP)",
+    "level": "central",
+    "state": null,
+    "education_levels": [
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "special_criteria": "Only for dependent wards/widows of CAPF/Assam Rifles personnel - confirm"
+    },
+    "benefits": "Annual scholarship for dependent wards/widows of CAPF and Assam Rifles personnel as per norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "service/relationship certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "possibly_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)"
+   ],
+   "unknowns": [
+    "Only for dependent wards/widows of CAPF/Assam Rifles personnel - confirm"
+   ],
+   "failures": [],
+   "critic_flags": []
+  }
+ ],
+ "not_eligible": [
+  {
+   "scheme": {
+    "id": "aicte-saksham",
+    "name": "AICTE Saksham Scholarship for Specially Abled Students",
+    "provider": "AICTE (NSP)",
+    "level": "central",
+    "state": null,
+    "education_levels": [
+     "diploma",
+     "undergraduate"
+    ],
+    "eligibility": {
+     "disability_required": true,
+     "max_family_income_inr": 800000
+    },
+    "benefits": "Annual support for students with disabilities in technical education as per AICTE norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "disability certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Family income within cap Rs 800,000"
+   ],
+   "unknowns": [],
+   "failures": [
+    "Scheme is for students with disabilities"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "ka-fee-concession",
+    "name": "Karnataka Fee Concession / Fee Reimbursement",
+    "provider": "Government of Karnataka (State Scholarship Portal)",
+    "level": "state",
+    "state": "KA",
+    "education_levels": [
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "categories": [
+      "SC",
+      "ST",
+      "OBC"
+     ]
+    },
+    "benefits": "Fee concession/reimbursement for eligible students as per Karnataka norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "caste/community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://ssp.karnataka.gov.in/",
+    "source_url": "https://ssp.karnataka.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Category matches (OBC)"
+   ],
+   "unknowns": [],
+   "failures": [
+    "Scheme is for KA; profile state is AP"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "ka-ssp-post-matric",
+    "name": "Karnataka SSP Post Matric Scholarship",
+    "provider": "Government of Karnataka (State Scholarship Portal)",
+    "level": "state",
+    "state": "KA",
+    "education_levels": [
+     "class_11_12",
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "categories": [
+      "SC",
+      "ST",
+      "OBC"
+     ]
+    },
+    "benefits": "Fee and maintenance support for eligible categories as per Karnataka norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "caste/community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://ssp.karnataka.gov.in/",
+    "source_url": "https://ssp.karnataka.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Category matches (OBC)"
+   ],
+   "unknowns": [],
+   "failures": [
+    "Scheme is for KA; profile state is AP"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "kl-higher-education-scholarship",
+    "name": "Kerala State Higher Education Scholarship",
+    "provider": "Kerala State Higher Education Council",
+    "level": "state",
+    "state": "KL",
+    "education_levels": [
+     "undergraduate"
+    ],
+    "eligibility": {
+     "special_criteria": "Merit criteria apply - confirm with KSHEC"
+    },
+    "benefits": "Annual scholarship for meritorious undergraduate students in Kerala as per norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://www.kshec.kerala.gov.in/",
+    "source_url": "https://www.kshec.kerala.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)"
+   ],
+   "unknowns": [
+    "Merit criteria apply - confirm with KSHEC"
+   ],
+   "failures": [
+    "Scheme is for KL; profile state is AP"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "kl-egrantz-post-matric",
+    "name": "Kerala e-grantz Post Matric Scholarship",
+    "provider": "Government of Kerala (e-grantz)",
+    "level": "state",
+    "state": "KL",
+    "education_levels": [
+     "class_11_12",
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "categories": [
+      "SC",
+      "ST",
+      "OBC"
+     ]
+    },
+    "benefits": "Fee and monthly stipend support for eligible categories as per Kerala norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "caste/community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://www.egrantz.kerala.gov.in/",
+    "source_url": "https://www.egrantz.kerala.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Category matches (OBC)"
+   ],
+   "unknowns": [],
+   "failures": [
+    "Scheme is for KL; profile state is AP"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "tg-overseas-vidya-nidhi",
+    "name": "Mahatma Jyotiba Phule Overseas Vidya Nidhi",
+    "provider": "Government of Telangana (ePASS)",
+    "level": "state",
+    "state": "TG",
+    "education_levels": [
+     "postgraduate"
+    ],
+    "eligibility": {
+     "categories": [
+      "OBC",
+      "EBC"
+     ]
+    },
+    "benefits": "Financial assistance for eligible students pursuing postgraduate studies abroad as per norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "caste/community certificate",
+     "admission letter from foreign university",
+     "passport"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://telanganaepass.cgg.gov.in/",
+    "source_url": "https://telanganaepass.cgg.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Category matches (OBC)"
+   ],
+   "unknowns": [],
+   "failures": [
+    "Scheme is for TG; profile state is AP",
+    "Education level undergraduate not covered (postgraduate)"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "nsp-merit-cum-means-minority",
+    "name": "Merit-cum-Means Scholarship for Minority Students",
+    "provider": "Ministry of Minority Affairs (NSP)",
+    "level": "central",
+    "state": null,
+    "education_levels": [
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "minority_required": true,
+     "max_family_income_inr": 250000
+    },
+    "benefits": "Course fee and maintenance support for professional/technical courses as per norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "minority community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Family income within cap Rs 250,000"
+   ],
+   "unknowns": [],
+   "failures": [
+    "Scheme is for minority community"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "nmms",
+    "name": "National Means-cum-Merit Scholarship (NMMS)",
+    "provider": "Ministry of Education (NSP)",
+    "level": "central",
+    "state": null,
+    "education_levels": [
+     "class_9_10"
+    ],
+    "eligibility": {
+     "max_family_income_inr": 350000,
+     "special_criteria": "Selection test (MAT/SAT) must be qualified - confirm"
+    },
+    "benefits": "Annual scholarship from class 9 to 12 for meritorious students from economically weaker sections; selection test applies",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Family income within cap Rs 350,000"
+   ],
+   "unknowns": [
+    "Selection test (MAT/SAT) must be qualified - confirm"
+   ],
+   "failures": [
+    "Education level undergraduate not covered (class_9_10)"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "nsp-post-matric-minority",
+    "name": "Post Matric Scholarship for Minority Students",
+    "provider": "Ministry of Minority Affairs (NSP)",
+    "level": "central",
+    "state": null,
+    "education_levels": [
+     "class_11_12",
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "minority_required": true,
+     "max_family_income_inr": 200000
+    },
+    "benefits": "Admission/tuition fee and maintenance support as per norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "minority community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Family income within cap Rs 200,000"
+   ],
+   "unknowns": [],
+   "failures": [
+    "Scheme is for minority community"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "nsp-post-matric-sc",
+    "name": "Post Matric Scholarship for SC Students",
+    "provider": "Ministry of Social Justice and Empowerment (NSP)",
+    "level": "central",
+    "state": null,
+    "education_levels": [
+     "class_11_12",
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "categories": [
+      "SC"
+     ],
+     "max_family_income_inr": 250000
+    },
+    "benefits": "Maintenance allowance and fee support as per scheme norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "caste/community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Family income within cap Rs 250,000"
+   ],
+   "unknowns": [],
+   "failures": [
+    "Category OBC not in eligible categories (SC)"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "nsp-post-matric-st",
+    "name": "Post Matric Scholarship for ST Students",
+    "provider": "Ministry of Tribal Affairs (NSP)",
+    "level": "central",
+    "state": null,
+    "education_levels": [
+     "class_11_12",
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "categories": [
+      "ST"
+     ],
+     "max_family_income_inr": 250000
+    },
+    "benefits": "Maintenance allowance and fee support as per scheme norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "caste/community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Family income within cap Rs 250,000"
+   ],
+   "unknowns": [],
+   "failures": [
+    "Category OBC not in eligible categories (ST)"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "tn-pudhumai-penn",
+    "name": "Pudhumai Penn Scheme",
+    "provider": "Government of Tamil Nadu",
+    "level": "state",
+    "state": "TN",
+    "education_levels": [
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "gender": "female",
+     "special_criteria": "Must have studied in Tamil Nadu government school - confirm"
+    },
+    "benefits": "Monthly financial assistance for girl students from government schools pursuing higher education, as per TN norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "government school study certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://penkalvi.tn.gov.in/",
+    "source_url": "https://penkalvi.tn.gov.in/",
+    "last_verified": "2026-12-24",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Gender criterion matches"
+   ],
+   "unknowns": [
+    "Must have studied in Tamil Nadu government school - confirm"
+   ],
+   "failures": [
+    "Scheme is for TN; profile state is AP"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "kl-suvarna-jubilee",
+    "name": "Suvarna Jubilee Merit Scholarship",
+    "provider": "Government of Kerala",
+    "level": "state",
+    "state": "KL",
+    "education_levels": [
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "max_family_income_inr": 100000,
+     "special_criteria": "Merit criteria apply - confirm on Kerala scholarship portal"
+    },
+    "benefits": "Annual merit scholarship for students from low-income families as per Kerala norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://www.dcescholarship.kerala.gov.in/",
+    "source_url": "https://www.dcescholarship.kerala.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)"
+   ],
+   "unknowns": [
+    "Merit criteria apply - confirm on Kerala scholarship portal"
+   ],
+   "failures": [
+    "Scheme is for KL; profile state is AP",
+    "Family income Rs 180,000 exceeds cap Rs 100,000"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "tn-post-matric-bc-mbc",
+    "name": "Tamil Nadu Post Matric Scholarship for BC/MBC Students",
+    "provider": "Government of Tamil Nadu",
+    "level": "state",
+    "state": "TN",
+    "education_levels": [
+     "class_11_12",
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "categories": [
+      "OBC"
+     ]
+    },
+    "benefits": "Fee and maintenance support for BC/MBC/DNC students as per Tamil Nadu norms (category mapping: OBC in AURA profile)",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "caste/community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://scholarships.tn.gov.in/",
+    "source_url": "https://scholarships.tn.gov.in/",
+    "last_verified": "2026-12-24",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Category matches (OBC)"
+   ],
+   "unknowns": [],
+   "failures": [
+    "Scheme is for TN; profile state is AP"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "tn-post-matric-sc-st",
+    "name": "Tamil Nadu Post Matric Scholarship for SC/ST Students",
+    "provider": "Government of Tamil Nadu",
+    "level": "state",
+    "state": "TN",
+    "education_levels": [
+     "class_11_12",
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "categories": [
+      "SC",
+      "ST"
+     ]
+    },
+    "benefits": "Tuition fee and maintenance support for SC/ST students as per Tamil Nadu norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "caste/community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://tnadtwscholarship.tn.gov.in/",
+    "source_url": "https://tnadtwscholarship.tn.gov.in/",
+    "last_verified": "2026-12-24",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)"
+   ],
+   "unknowns": [],
+   "failures": [
+    "Scheme is for TN; profile state is AP",
+    "Category OBC not in eligible categories (SC, ST)"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "tg-fee-reimbursement",
+    "name": "Telangana Fee Reimbursement Scheme",
+    "provider": "Government of Telangana (ePASS)",
+    "level": "state",
+    "state": "TG",
+    "education_levels": [
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "categories": [
+      "SC",
+      "ST",
+      "OBC",
+      "EBC"
+     ]
+    },
+    "benefits": "College fee reimbursement for eligible students as per Telangana norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "caste/community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://telanganaepass.cgg.gov.in/",
+    "source_url": "https://telanganaepass.cgg.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Category matches (OBC)"
+   ],
+   "unknowns": [],
+   "failures": [
+    "Scheme is for TG; profile state is AP"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "tg-epass-post-matric",
+    "name": "Telangana ePASS Post Matric Scholarship",
+    "provider": "Government of Telangana (ePASS)",
+    "level": "state",
+    "state": "TG",
+    "education_levels": [
+     "class_11_12",
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "categories": [
+      "SC",
+      "ST",
+      "OBC",
+      "EBC"
+     ]
+    },
+    "benefits": "Tuition fee reimbursement and maintenance charges for eligible categories as per Telangana norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "caste/community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://telanganaepass.cgg.gov.in/",
+    "source_url": "https://telanganaepass.cgg.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Category matches (OBC)"
+   ],
+   "unknowns": [],
+   "failures": [
+    "Scheme is for TG; profile state is AP"
+   ],
+   "critic_flags": []
+  },
+  {
+   "scheme": {
+    "id": "ka-vidyasiri",
+    "name": "Vidyasiri Scholarship",
+    "provider": "Government of Karnataka (State Scholarship Portal)",
+    "level": "state",
+    "state": "KA",
+    "education_levels": [
+     "class_11_12",
+     "diploma",
+     "undergraduate",
+     "postgraduate"
+    ],
+    "eligibility": {
+     "categories": [
+      "OBC"
+     ]
+    },
+    "benefits": "Food and accommodation assistance for OBC students who could not get hostel admission, as per norms",
+    "documents": [
+     "Aadhaar card",
+     "income certificate",
+     "previous year marksheet",
+     "bank account passbook",
+     "bonafide certificate from institution",
+     "caste/community certificate"
+    ],
+    "deadline": null,
+    "official_apply_url": "https://ssp.karnataka.gov.in/",
+    "source_url": "https://ssp.karnataka.gov.in/",
+    "last_verified": "2026-12-23",
+    "note": "Verify current-year guidelines, income criteria and deadline on the official portal before applying."
+   },
+   "status": "not_eligible",
+   "reasons": [
+    "Education level covered (undergraduate)",
+    "Category matches (OBC)"
+   ],
+   "unknowns": [],
+   "failures": [
+    "Scheme is for KA; profile state is AP"
+   ],
+   "critic_flags": []
+  }
+ ],
+ "document_checklist": [
+  "Aadhaar card",
+  "bank account passbook",
+  "bonafide certificate from institution",
+  "caste/community certificate",
+  "income certificate",
+  "previous year marksheet",
+  "service/relationship certificate",
+  "supporting category certificate"
+ ],
+ "verification": {
+  "deadline_not_recorded": {
+   "count": 27,
+   "scheme_ids": [
+    "aicte-pragati",
+    "ap-post-matric",
+    "nsp-post-matric-obc-ebc-dnt",
+    "aicte-swanath",
+    "nsp-central-sector",
+    "inspire-she",
+    "ap-jagananna-vasathi-deevena",
+    "ap-jagananna-vidya-deevena",
+    "pmss-capf",
+    "aicte-saksham",
+    "ka-fee-concession",
+    "ka-ssp-post-matric",
+    "kl-higher-education-scholarship",
+    "kl-egrantz-post-matric",
+    "tg-overseas-vidya-nidhi",
+    "nsp-merit-cum-means-minority",
+    "nmms",
+    "nsp-post-matric-minority",
+    "nsp-post-matric-sc",
+    "nsp-post-matric-st",
+    "tn-pudhumai-penn",
+    "kl-suvarna-jubilee",
+    "tn-post-matric-bc-mbc",
+    "tn-post-matric-sc-st",
+    "tg-fee-reimbursement",
+    "tg-epass-post-matric",
+    "ka-vidyasiri"
+   ],
+   "note": "Deadlines: verify current cycle on the official portal (not recorded for these schemes)"
+  },
+  "exceptional_flags": []
+ }
+}
