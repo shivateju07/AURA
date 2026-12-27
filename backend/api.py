@@ -1,4 +1,4 @@
-"""AURA FastAPI backend (Day 3).
+"""AURA FastAPI backend (Day 5, v1).
 
 Endpoints:
   GET  /health          service + dataset status
@@ -27,7 +27,7 @@ app = FastAPI(
     title="AURA — AI Unified Research Assistant",
     description="Multi-agent scholarship research with verified official sources. "
                 "AURA guides and prepares only; users apply on official portals.",
-    version="0.3.0",
+    version="1.0.0",
 )
 
 # Local frontend dev (Next.js on :3000) + configurable extra origins.

@@ -5,6 +5,17 @@ Multi-agent deep-research assistant that helps students find scholarships and st
 **Scope v1:** Scholarships + student schemes · AP, Telangana, Karnataka, Kerala, Tamil Nadu + central (NSP) · English
 **Safety:** AURA guides and prepares. It never logs in as the user or submits applications. Users apply themselves on official portals.
 
+## Live (Day 5, v1)
+- **App:** https://aura-rho-pearl.vercel.app
+- **API:** https://aura-api-sigma.vercel.app (`GET /health`, `POST /research`, `GET /schemes`)
+- **Repo:** https://github.com/shivateju07/AURA
+
+Frontend and API both run on Vercel's free tier. The API is the FastAPI app
+served through the root `main.py` wrapper (per-IP rate limiting on
+`POST /research`, CORS for the deployed frontend). Screenshots: landing,
+research dashboard, scheme explorer and mobile views are in the Day 5 launch
+pack; the sample report is at `docs/sample-report.md`.
+
 ## Agents
 Planner → Researcher → Critic → Writer, using MCP-style tools over a curated verified dataset plus live official-source checks.
 Eligibility decisions are deterministic rules (`backend/eligibility.py`); an optional LLM
@@ -42,6 +53,8 @@ curl -X POST localhost:8000/research -H 'Content-Type: application/json' -d '{
 ```
 CORS is enabled for local frontend dev (`http://localhost:3000`); add deployed
 origins via `AURA_CORS_ORIGINS` (see `.env.example`). No API key required.
+For public deployment, `main.py` wraps the app with per-IP rate limiting
+(30 `POST /research` requests/minute/IP) and CORS for `*.vercel.app` origins.
 
 ## Run tests
 ```bash
@@ -56,25 +69,28 @@ python3 -m unittest discover -s backend/tests -t . -v          # stdlib core
 - `backend/mcp_tools/` — scheme_search, eligibility_check, document_checklist, deadline_tracker, official_source_fetch (gov domains only), with MCP-style tool registry
 - `backend/pipeline.py` — `run_aura(profile)` orchestration + CLI demo
 - `backend/api.py` — FastAPI app (health, schemes, research, tools) with Pydantic validation + CORS
-- `backend/tests/` — stdlib unittest suite
+- `main.py` — public deployment entrypoint (Vercel Python runtime): rate limiting + deployed-frontend CORS
+- `backend/tests/` — stdlib unittest suite, including Day 5 cross-state/category evaluation scenarios
 - `docs/sample-report.md` — Day 3 sample report from a demo profile
 
-## Honest status (Day 3 of 5)
-Critic/writer report polish done and tested (24 tests: 18 core + 6 API).
-Reports now open with a summary block (eligible / possibly / not-eligible counts
-+ combined documents count), repeated verification notes are grouped into one
-section (deadlines are not recorded for the 27 curated schemes - verify the
-current cycle on the official portal; no deadline is ever invented), per-scheme
-critic notes appear only for exceptional flags, and each eligible scheme has a
-"Next step" line with its official apply link (guide-and-prepare only - AURA
-never submits for the user). See `docs/sample-report.md` for a demo-profile
-report. `POST /research` also returns a grouped `verification` object alongside
-the existing fields. Tamil Nadu scheme URLs point to the specific official
-portals. Benefit amounts are described generally, not invented. Schemes with
-criteria a profile cannot confirm (merit, special categories) are reported as
-"possibly eligible", never "eligible". No auth/rate-limiting yet - needed
-before public deploy. Next: frontend, free deployment. See
-`docs/ARCHITECTURE.md` and `docs/ROADMAP.md`.
+## Honest status (Day 5 of 5 — v1 live)
+Frontend and API are deployed free on Vercel and verified live. 32 backend
+tests pass (core + API + Day 5 evaluation scenarios across AP/TG/KA/KL/TN and
+SC/ST/OBC/GENERAL profiles); the frontend typechecks and builds clean.
+Reports open with a summary block, repeated verification notes are grouped
+into one section (deadlines are not recorded for the 27 curated schemes -
+verify the current cycle on the official portal; no deadline is ever
+invented), per-scheme critic notes appear only for exceptional flags, and
+each eligible scheme has a "Next step" line with its official apply link
+(guide-and-prepare only - AURA never submits for the user). Benefit amounts
+are described generally, not invented. Schemes with criteria a profile
+cannot confirm (merit, special categories) are reported as "possibly
+eligible", never "eligible". Public `POST /research` is rate-limited per IP;
+there is no user auth in v1 and no personal data is stored. The dataset is
+curated (27 schemes), not a live government feed - always confirm the
+current cycle on the official portal before applying. Next: verified
+deadlines, more schemes, regional languages. See `docs/ARCHITECTURE.md`
+and `docs/ROADMAP.md`.
 
 ## Stack (free)
 Next.js + TypeScript + Tailwind (Vercel) · Python agents · MCP tools · Supabase PostgreSQL · BYO LLM key with rules-engine fallback.

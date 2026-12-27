@@ -1,11 +1,11 @@
-# AURA Frontend (Day 4 demo)
+# AURA Frontend (Day 5, v1 live)
 
 Next.js + TypeScript + Tailwind CSS v4. Clean professional navy/teal design
 system — no purple, no gradient blobs, no AI-template look.
 
-> **Demo gate:** this frontend is shown to Teju first. Commit and deploy only
-> after design approval. Planned deploy: Vercel (frontend) + free Python host
-> (FastAPI backend), CORS locked to the Vercel domain.
+> **Live:** https://aura-rho-pearl.vercel.app — deployed on Vercel's free
+> tier, calling the FastAPI backend at https://aura-api-sigma.vercel.app
+> (`NEXT_PUBLIC_API_URL`). Design v1 as approved by Teju; redesign later.
 
 ## Pages
 
