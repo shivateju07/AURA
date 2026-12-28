@@ -32,9 +32,9 @@ const labelCls =
   "mb-2 block text-[11px] font-bold uppercase tracking-[0.16em] text-slate-ink";
 
 const DONUT_COLORS: Record<Status, string> = {
-  eligible: "#14a38e",
-  possibly_eligible: "#c98a1b",
-  not_eligible: "#c3d2e6",
+  eligible: "#b3122e",
+  possibly_eligible: "#7a7f87",
+  not_eligible: "#d4d6da",
 };
 
 function Donut({ counts }: { counts: Record<Status, number> }) {
@@ -55,7 +55,7 @@ function Donut({ counts }: { counts: Record<Status, number> }) {
     <div className="relative h-[148px] w-[148px] shrink-0">
       <svg viewBox="0 0 128 128" className="h-full w-full -rotate-90" role="img"
         aria-label={`${counts.eligible} eligible, ${counts.possibly_eligible} possibly eligible, ${counts.not_eligible} not eligible`}>
-        <circle cx="64" cy="64" r={r} fill="none" stroke="#eef3fa" strokeWidth="15" />
+        <circle cx="64" cy="64" r={r} fill="none" stroke="#ececef" strokeWidth="15" />
         {segments.map((seg) => (
           <circle
             key={seg.status}
@@ -91,9 +91,9 @@ function ProgressRing({ done, total }: { done: number; total: number }) {
     <div className="relative h-[68px] w-[68px] shrink-0">
       <svg viewBox="0 0 64 64" className="h-full w-full -rotate-90" role="progressbar"
         aria-valuenow={done} aria-valuemax={total} aria-label="Documents ready">
-        <circle cx="32" cy="32" r={r} fill="none" stroke="#eef3fa" strokeWidth="7" />
+        <circle cx="32" cy="32" r={r} fill="none" stroke="#ececef" strokeWidth="7" />
         <circle
-          cx="32" cy="32" r={r} fill="none" stroke="#14a38e" strokeWidth="7"
+          cx="32" cy="32" r={r} fill="none" stroke="#b3122e" strokeWidth="7"
           strokeLinecap="round"
           strokeDasharray={`${frac * c} ${c}`}
           style={{ transition: "stroke-dasharray 0.6s cubic-bezier(0.22,1,0.36,1)" }}
@@ -440,7 +440,7 @@ function ResearchInner() {
                         {(
                           [
                             ["eligible", "text-teal-600"],
-                            ["possibly_eligible", "text-amber-ink"],
+                            ["possibly_eligible", "text-slate-ink"],
                             ["not_eligible", "text-navy-900"],
                           ] as [Status, string][]
                         ).map(([s, cls]) => (
@@ -538,7 +538,7 @@ function ResearchInner() {
                         }`}>
                         {STATUS_META[s].label}
                         <span className={`numeral ml-2 rounded-full px-2 py-0.5 text-xs ${
-                          tab === s ? "bg-teal-500 text-navy-950" : "bg-navy-50 text-navy-700"
+                          tab === s ? "bg-teal-500 text-white" : "bg-navy-50 text-navy-700"
                         }`}>
                           {result.counts[s]}
                         </span>

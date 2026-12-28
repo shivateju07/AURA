@@ -137,7 +137,7 @@ export function ResultCard({ result }: { result: SchemeResult }) {
               href={scheme.official_apply_url}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-teal-500 px-4 py-2.5 text-sm font-bold text-navy-950 transition hover:bg-teal-400"
+              className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-teal-500 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-teal-400"
             >
               {hostOf(scheme.official_apply_url)}
               <ArrowUpRight className="h-4 w-4" aria-hidden />

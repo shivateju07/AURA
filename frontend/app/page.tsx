@@ -162,7 +162,7 @@ export default function LandingPage() {
             >
               <Link
                 href="/research"
-                className="group inline-flex items-center gap-3 rounded-full bg-teal-500 py-3 pl-7 pr-3 text-[15px] font-bold text-navy-950 transition hover:bg-teal-400"
+                className="group inline-flex items-center gap-3 rounded-full bg-teal-500 py-3 pl-7 pr-3 text-[15px] font-bold text-white transition hover:bg-teal-400"
               >
                 Check my eligibility
                 <span className="flex h-9 w-9 items-center justify-center rounded-full bg-navy-950 text-white transition-transform duration-300 group-hover:translate-x-1">
@@ -217,7 +217,7 @@ export default function LandingPage() {
                   </p>
                 </div>
                 <div className="text-center">
-                  <p className="numeral text-5xl font-black text-amber-ink">
+                  <p className="numeral text-5xl font-black text-slate-ink">
                     {sample.counts.possibly_eligible}
                   </p>
                   <p className="mt-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-slate-ink">
@@ -276,7 +276,7 @@ export default function LandingPage() {
               3 eligible schemes found
             </div>
             <div
-              className="floaty absolute -bottom-5 right-6 hidden items-center gap-2 rounded-full bg-teal-500 py-2 pl-3 pr-4 text-xs font-bold text-navy-950 shadow-xl sm:flex"
+              className="floaty absolute -bottom-5 right-6 hidden items-center gap-2 rounded-full bg-teal-500 py-2 pl-3 pr-4 text-xs font-bold text-white shadow-xl sm:flex"
               style={{ "--tilt": "2deg", animationDelay: "1.4s" } as React.CSSProperties}
             >
               <Landmark className="h-3.5 w-3.5" aria-hidden />
@@ -412,7 +412,7 @@ export default function LandingPage() {
               >
                 <Landmark className="h-4 w-4" aria-hidden />
                 Explore all 27 schemes
-                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-teal-500 text-navy-950 transition-transform duration-300 group-hover:translate-x-1">
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-teal-500 text-white transition-transform duration-300 group-hover:translate-x-1">
                   <ArrowRight className="h-4 w-4" aria-hidden />
                 </span>
               </Link>
@@ -482,7 +482,7 @@ export default function LandingPage() {
             </p>
             <Link
               href="/research"
-              className="group mt-10 inline-flex items-center gap-3 rounded-full bg-teal-500 py-3.5 pl-8 pr-3.5 text-base font-bold text-navy-950 transition hover:bg-teal-400"
+              className="group mt-10 inline-flex items-center gap-3 rounded-full bg-teal-500 py-3.5 pl-8 pr-3.5 text-base font-bold text-white transition hover:bg-teal-400"
             >
               Start eligibility research
               <span className="flex h-10 w-10 items-center justify-center rounded-full bg-navy-950 text-white transition-transform duration-300 group-hover:translate-x-1">
